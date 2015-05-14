@@ -15,4 +15,4 @@ Once it is done , create the image using process method :
 
 To get the result , you've got two options : 
 - Write the image to a file using : `builder.imageToFile(String path);`
-- Or get the ***Graphics*** object to draw the result on a window
+- Or get the ***Graphics*** object to draw the result on a window using : `builder.getImage()`
