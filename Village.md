@@ -1,5 +1,3 @@
-### Village Class
-
 ## Introduction : 
 The Village object is the core of the api , almost all modification go through it.
 
