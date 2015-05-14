@@ -10,3 +10,5 @@ Start by creating a village object , you need to pass your json village as a str
 Now the json will be parsed , and you will have to use the modules to mod it !
 Different modules are present : ***buildings , traps , decos and respawnVars***
 You can access them like this : `village.buildings(); // Accessing buildings module`
+
+To get info on how to use the modules , check the dedicated wiki page for each module.
